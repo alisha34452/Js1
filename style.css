@@ -1,0 +1,33 @@
+body{
+    background-color:darkslateblue;
+    
+}
+div{
+    text-align: right;
+
+}
+a:hover{
+    color: azure;
+}
+h1{
+    text-align: left;
+ 
+}
+div{
+    cursor: pointer;
+}
+p{
+    text-align: left;
+    cursor: pointer;
+}
+h3{
+    text-align: left;
+}
+p{
+  margin: 1%;
+
+}
+body{
+    background: url("photo.jpg");
+    padd
+}
